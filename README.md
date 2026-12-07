@@ -1,5 +1,5 @@
 # Ex.No:06 JavaScript Calculator
-## Date:
+## Date:  07-12-2026
 ## AIM
 
 To design and develop a simple calculator using HTML, CSS, and JavaScript to perform basic arithmetic operations such as addition, subtraction, multiplication, and division.
@@ -18,11 +18,61 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 10. Test the calculator with different arithmetic operations.
 
 ## PROGRAM
+```
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JavaScript Calculator</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/calculator.js" defer></script>
+</head>
+<body>
+  <main class="calculator" aria-label="Calculator">
+    <p class="eyebrow">Simple arithmetic</p>
+    <h1>Calculator</h1>
 
+    <div class="display" aria-live="polite">
+      <div id="expression" class="expression">&nbsp;</div>
+      <output id="display" class="result">0</output>
+    </div>
+
+    <div class="keys">
+      <button class="key utility" data-action="clear" type="button">AC</button>
+      <button class="key utility" data-action="delete" type="button">DEL</button>
+      <button class="key utility" data-action="sign" type="button">+/−</button>
+      <button class="key operator" data-value="÷" type="button">÷</button>
+
+      <button class="key" data-value="7" type="button">7</button>
+      <button class="key" data-value="8" type="button">8</button>
+      <button class="key" data-value="9" type="button">9</button>
+      <button class="key operator" data-value="×" type="button">×</button>
+
+      <button class="key" data-value="4" type="button">4</button>
+      <button class="key" data-value="5" type="button">5</button>
+      <button class="key" data-value="6" type="button">6</button>
+      <button class="key operator" data-value="−" type="button">−</button>
+
+      <button class="key" data-value="1" type="button">1</button>
+      <button class="key" data-value="2" type="button">2</button>
+      <button class="key" data-value="3" type="button">3</button>
+      <button class="key operator" data-value="+" type="button">+</button>
+
+      <button class="key zero" data-value="0" type="button">0</button>
+      <button class="key" data-value="." type="button">.</button>
+      <button class="key equals" data-action="equals" type="button">=</button>
+    </div>
+
+    <p class="hint">Use your keyboard or tap the buttons</p>
+  </main>
+</body>
+</html>
+```
 
 
 ## OUTPUT
-
+![alt text](<Screenshot (199).png>)
 
 ## RESULT
 
